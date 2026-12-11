@@ -1,0 +1,30 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.env
+
+# Trained model artefacts are large binaries: copy them in locally (see backend/models/README.md)
+backend/models/*
+!backend/models/README.md
+
+# Training artefacts (datasets, caches, checkpoints, logs)
+training/data/
+training/checkpoints/
+training/.hf-cache/
+training/logs/
+
+# Deployment staging folder (built by deploy/build_space.py)
+deploy/.space/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
