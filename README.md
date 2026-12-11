@@ -1,7 +1,7 @@
 # EmotionLens: Multimodal Emotion Detection Using Facial Images and Text
 
 Web application for the Manav Rachna University research project by **Drishti & Gunjan**
-(guide: **Dr. Roshi Saxena**, co-author: **Dr. Urmila Pilania**).
+(guide: **Dr. Roshi Saxena**, Mr. Ashish Rai co-author: **Dr. Urmila Pilania**).
 
 It serves two **independent** models:
 
