@@ -1,0 +1,12 @@
+# Core backend dependencies: enough to run the API in MOCK_MODE and run the tests.
+# For real model inference, also install requirements-ml.txt (see README).
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic>=2
+numpy
+pillow
+opencv-python-headless>=4.8,<5  # 5.x no longer bundles the Haar cascade files
+contractions
+pytest
+httpx2  # HTTP client used by the FastAPI/Starlette TestClient

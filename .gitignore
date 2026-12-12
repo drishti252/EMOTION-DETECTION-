@@ -28,3 +28,9 @@ frontend/dist/
 Thumbs.db
 .vscode/
 .idea/
+
+# Vercel staging folder (frontend/dist + deploy/vercel.json)
+deploy/.vercel-site/
+
+# Real Vercel config holds the private Modal backend URL: copy deploy/vercel.example.json to deploy/vercel.json and fill it in
+deploy/vercel.json

@@ -1,0 +1,76 @@
+{
+  "model": "DistilBERT",
+  "source": "Reported in the project research paper (overall metrics; per-class values from Table II).",
+  "classes": ["anger", "boredom", "empty", "enthusiasm", "fun", "happiness", "hate", "love", "neutral", "relief", "sadness", "surprise", "worry"],
+  "dataset": {"original": 40000, "after_cleaning": 39920, "train": 31936, "val": 3992, "test": 3992},
+  "display": {"accuracy_decimals": 2},
+  "overall": {
+    "accuracy": 0.8040,
+    "loss": null,
+    "macro_precision": 0.76,
+    "macro_recall": 0.75,
+    "macro_f1": 0.75,
+    "weighted_f1": 0.80,
+    "evaluated_samples": 2535
+  },
+  "per_class": [
+    {"label": "anger",      "precision": 0.76, "recall": 0.72, "f1": 0.74, "support": 81},
+    {"label": "boredom",    "precision": 0.68, "recall": 0.61, "f1": 0.64, "support": 80},
+    {"label": "empty",      "precision": 0.63, "recall": 0.62, "f1": 0.62, "support": 37},
+    {"label": "enthusiasm", "precision": 0.79, "recall": 0.86, "f1": 0.82, "support": 593},
+    {"label": "fun",        "precision": 0.76, "recall": 0.79, "f1": 0.77, "support": 340},
+    {"label": "happiness",  "precision": 0.78, "recall": 0.74, "f1": 0.76, "support": 239},
+    {"label": "hate",       "precision": 0.70, "recall": 0.67, "f1": 0.68, "support": 165},
+    {"label": "love",       "precision": 0.81, "recall": 0.78, "f1": 0.79, "support": 120},
+    {"label": "neutral",    "precision": 0.84, "recall": 0.86, "f1": 0.85, "support": 320},
+    {"label": "relief",     "precision": 0.79, "recall": 0.75, "f1": 0.77, "support": 100},
+    {"label": "sadness",    "precision": 0.82, "recall": 0.80, "f1": 0.81, "support": 200},
+    {"label": "surprise",   "precision": 0.78, "recall": 0.76, "f1": 0.77, "support": 110},
+    {"label": "worry",      "precision": 0.75, "recall": 0.72, "f1": 0.73, "support": 150}
+  ],
+  "confusion_matrix": null,
+  "training_history": null,
+  "notes": {
+    "best_epoch": null,
+    "peak_val_accuracy": 0.997,
+    "peak_val_accuracy_flagged": true,
+    "lr": 2e-5,
+    "weight_decay": 0.01,
+    "max_len": 128,
+    "batch_size": "16 / 32",
+    "fp16": true,
+    "hardware": "Tesla T4",
+    "honesty_note": "Validation accuracy briefly peaked near 99.7% around epoch 65 before settling around 80%; the reported 80.40% test accuracy corresponds to the stable region. This behaviour is under investigation.",
+    "support_note": "Per-class support values (paper Table II) sum to 2,535 evaluated samples, while the test split contains 3,992 tweets. Both figures are shown exactly as reported."
+  },
+  "architecture": {
+    "framework": "PyTorch + Hugging Face Transformers",
+    "base_model": "distilbert-base-uncased",
+    "layers": [
+      "WordPiece tokenizer (uncased), max length 128",
+      "Token + position embeddings (768-d)",
+      "6 transformer blocks (768-d hidden)",
+      "[CLS] representation",
+      "Classification head (AutoModelForSequenceClassification)",
+      "Softmax over 13 classes"
+    ],
+    "output": "Softmax over 13 classes"
+  },
+  "preprocessing": {
+    "cleaning": [
+      "Remove URLs",
+      "Remove @mentions",
+      "Strip # (keep the word)",
+      "Expand contractions",
+      "Remove non-alphanumeric characters",
+      "Collapse whitespace",
+      "Lowercase"
+    ],
+    "tokenizer": "distilbert-base-uncased tokenizer, truncation at 128 tokens"
+  },
+  "insights": {
+    "strong_reason": "Frequent classes such as neutral and enthusiasm are recognised well.",
+    "weak_reason": "Rare classes such as empty and boredom are recognised poorly.",
+    "confusions": "Confusions mostly occur between semantically close classes (sadness / worry, happiness / fun / neutral)."
+  }
+}

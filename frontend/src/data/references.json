@@ -1,0 +1,72 @@
+[
+  {
+    "n": 1,
+    "ieee": "X. Yang, S. Feng, D. Wang, and Y. Zhang, \"Image-Text Multimodal Emotion Classification via Multi-View Attentional Network,\" IEEE Trans. Multimedia, vol. 23, pp. 4014–4026, 2021, doi: 10.1109/TMM.2020.3035277.",
+    "doi": "10.1109/TMM.2020.3035277",
+    "verified": true,
+    "note": null
+  },
+  {
+    "n": 2,
+    "ieee": "T. Zhu, L. Li, J. Yang, S. Zhao, H. Liu, and J. Qian, \"Multimodal Sentiment Analysis With Image-Text Interaction Network,\" IEEE Trans. Multimedia, vol. 25, pp. 3375–3385, 2023, doi: 10.1109/TMM.2022.3160060.",
+    "doi": "10.1109/TMM.2022.3160060",
+    "verified": true,
+    "note": null
+  },
+  {
+    "n": 3,
+    "ieee": "Z. Liu, J. Lin, Y. Chen, and Y. Dong, \"Multimodal Aspect-Based Sentiment Analysis with External Knowledge and Multi-granularity Image-Text Features,\" Neural Process. Lett., vol. 57, no. 2, Art. no. 25, 2025, doi: 10.1007/s11063-025-11737-x.",
+    "doi": "10.1007/s11063-025-11737-x",
+    "verified": true,
+    "note": null
+  },
+  {
+    "n": 4,
+    "ieee": "U. U. Deshpande et al., \"Multimodal sentiment analysis using image and text fusion for emotion detection,\" Discover Comput., vol. 28, no. 1, Art. no. 230, 2025, doi: 10.1007/s10791-025-09756-2.",
+    "doi": "10.1007/s10791-025-09756-2",
+    "verified": true,
+    "note": null
+  },
+  {
+    "n": 5,
+    "ieee": "L. Jia, T. Ma, H. Rong, and N. Al-Nabhan, \"Affective Region Recognition and Fusion Network for Target-Level Multimodal Sentiment Classification,\" IEEE Trans. Emerg. Topics Comput., vol. 12, no. 3, pp. 688–699, 2024, doi: 10.1109/TETC.2022.3231746.",
+    "doi": "10.1109/TETC.2022.3231746",
+    "verified": true,
+    "note": "The DOI listed in the project specification (10.1109/TETC.2022.3223591) does not resolve; the DOI shown here was verified via Crossref by exact title."
+  },
+  {
+    "n": 6,
+    "ieee": "T. Zhu, L. Li, J. Yang, S. Zhao, and X. Xiao, \"Multimodal Emotion Classification With Multi-Level Semantic Reasoning Network,\" IEEE Trans. Multimedia, vol. 25, pp. 6868–6880, 2023, doi: 10.1109/TMM.2022.3214989.",
+    "doi": "10.1109/TMM.2022.3214989",
+    "verified": true,
+    "note": null
+  },
+  {
+    "n": 7,
+    "ieee": "Fatimi et al., \"Toward a Dual Attention Model for Image-Text Sentiment Classification,\" in Proc. IEEE AMCAI, 2023.",
+    "doi": null,
+    "verified": false,
+    "note": "No DOI is given in the project specification; author initials and pages are not listed there either."
+  },
+  {
+    "n": 8,
+    "ieee": "F. Kaya, Y. E. Karaca, S. Aslan, and M. Yıldırım, \"Advancing multimodal emotion analysis: a hybrid deep learning approach with intermediate fusion and multi-task learning,\" Vis. Comput., vol. 42, no. 6, Art. no. 253, 2026, doi: 10.1007/s00371-026-04475-1.",
+    "doi": "10.1007/s00371-026-04475-1",
+    "verified": true,
+    "note": null
+  },
+  {
+    "n": 9,
+    "ieee": "I. S. Makkar and S. Chadha, \"Unsupervised Emotion Matching for Image and Text Input,\" in Proc. 2024 IEEE International Conference on Interdisciplinary Approaches in Technology and Management for Social Innovation (IATMSI), 2024, pp. 1–6, doi: 10.1109/IATMSI60426.2024.10502459.",
+    "doi": "10.1109/IATMSI60426.2024.10502459",
+    "verified": true,
+    "note": null
+  },
+  {
+    "n": 10,
+    "ieee": "R. Wang, J. Han, and Z. Wang, \"Sentiment Analysis of Social Media User Images Based on Big Data Analysis,\" in Advances in Transdisciplinary Engineering, 2025, doi: 10.3233/ATDE250601.",
+    "doi": "10.3233/ATDE250601",
+    "verified": true,
+    "note": null
+  }
+]
