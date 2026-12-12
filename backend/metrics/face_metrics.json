@@ -1,0 +1,54 @@
+{
+  "model": "Custom CNN",
+  "source": "Reported in the project research paper (overall metrics; per-class values from Fig. 2).",
+  "classes": ["angry", "disgust", "fear", "happy", "neutral", "sad", "surprise"],
+  "dataset": {"train": 12271, "val": 1533, "test": 1535},
+  "display": {"accuracy_decimals": 1},
+  "overall": {
+    "accuracy": 0.823,
+    "loss": 0.548,
+    "macro_precision": 0.79,
+    "macro_recall": 0.77,
+    "macro_f1": 0.78,
+    "weighted_f1": 0.82
+  },
+  "per_class": [
+    {"label": "angry",    "precision": 0.76, "recall": 0.74, "f1": 0.75, "support": null},
+    {"label": "disgust",  "precision": 0.70, "recall": 0.63, "f1": 0.66, "support": null},
+    {"label": "fear",     "precision": 0.78, "recall": 0.68, "f1": 0.73, "support": null},
+    {"label": "happy",    "precision": 0.91, "recall": 0.93, "f1": 0.92, "support": null},
+    {"label": "neutral",  "precision": 0.78, "recall": 0.82, "f1": 0.80, "support": null},
+    {"label": "sad",      "precision": 0.76, "recall": 0.78, "f1": 0.77, "support": null},
+    {"label": "surprise", "precision": 0.82, "recall": 0.81, "f1": 0.81, "support": null}
+  ],
+  "confusion_matrix": null,
+  "training_history": null,
+  "notes": {"best_epoch": 17, "stopped_epoch": 21, "params": 9827655},
+  "architecture": {
+    "framework": "TensorFlow / Keras",
+    "input": "224×224×3 RGB, scaled to [0, 1]",
+    "layers": [
+      "4 × (Conv2D 3×3, ReLU → MaxPooling2D) with 32 / 64 / 128 / 256 filters",
+      "Flatten",
+      "Dense 256, ReLU",
+      "Dropout 0.5",
+      "Dense 7, softmax"
+    ],
+    "output": "Softmax over 7 classes"
+  },
+  "preprocessing": {
+    "inference": ["Convert to RGB", "Resize to 224×224", "Rescale 1/255"],
+    "augmentation": ["Rotation ±15°", "Width/height shift 10%", "Zoom 10%", "Horizontal flip"]
+  },
+  "training": {
+    "early_stopping": true,
+    "optimizer": null,
+    "learning_rate": null,
+    "batch_size": null,
+    "loss_function": null
+  },
+  "insights": {
+    "weak_class_reason": "Disgust and fear have comparatively few training examples.",
+    "confusions": "Most confusions fall among neutral, sad and surprise."
+  }
+}

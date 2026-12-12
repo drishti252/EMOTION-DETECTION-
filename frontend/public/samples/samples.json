@@ -1,0 +1,30 @@
+[
+  {
+    "file": "sample-1.jpg",
+    "alt": "Smiling woman in a pink shirt",
+    "credit": "Joshua McKnight",
+    "license": "CC0 (resized)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Smiling_woman_pink_shirt.jpg"
+  },
+  {
+    "file": "sample-2.jpg",
+    "alt": "Woman with an angry expression",
+    "credit": "Lara604",
+    "license": "CC BY 2.0 (resized)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Angry_woman.jpg"
+  },
+  {
+    "file": "sample-3.jpg",
+    "alt": "Woman with a downcast expression",
+    "credit": "Jiri Hodan",
+    "license": "CC0 (resized)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sad_Woman.jpg"
+  },
+  {
+    "file": "sample-4.jpg",
+    "alt": "Close-up portrait of an older man",
+    "credit": "Wilfredor",
+    "license": "CC0 (resized)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sad_man_in_Maracaibo.jpg"
+  }
+]

@@ -1,0 +1,418 @@
+{
+  "model": "DistilBERT (re-trained for this demo)",
+  "source": "Measured on this deployment's held-out test split by training/train_text_model.py on 2026-09-29.",
+  "classes": [
+    "anger",
+    "boredom",
+    "empty",
+    "enthusiasm",
+    "fun",
+    "happiness",
+    "hate",
+    "love",
+    "neutral",
+    "relief",
+    "sadness",
+    "surprise",
+    "worry"
+  ],
+  "dataset": {
+    "original": 39998,
+    "after_cleaning": 39365,
+    "train": 31492,
+    "val": 3936,
+    "test": 3937
+  },
+  "display": {
+    "accuracy_decimals": 2
+  },
+  "overall": {
+    "accuracy": 0.3945,
+    "loss": 1.7617,
+    "macro_precision": 0.2545,
+    "macro_recall": 0.2177,
+    "macro_f1": 0.2124,
+    "weighted_f1": 0.3631,
+    "evaluated_samples": 3937
+  },
+  "per_class": [
+    {
+      "label": "anger",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 11
+    },
+    {
+      "label": "boredom",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 18
+    },
+    {
+      "label": "empty",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 80
+    },
+    {
+      "label": "enthusiasm",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 75
+    },
+    {
+      "label": "fun",
+      "precision": 0.3333,
+      "recall": 0.0339,
+      "f1": 0.0615,
+      "support": 177
+    },
+    {
+      "label": "happiness",
+      "precision": 0.3355,
+      "recall": 0.5039,
+      "f1": 0.4028,
+      "support": 512
+    },
+    {
+      "label": "hate",
+      "precision": 0.3964,
+      "recall": 0.3333,
+      "f1": 0.3621,
+      "support": 132
+    },
+    {
+      "label": "love",
+      "precision": 0.4533,
+      "recall": 0.4435,
+      "f1": 0.4484,
+      "support": 372
+    },
+    {
+      "label": "neutral",
+      "precision": 0.4346,
+      "recall": 0.5387,
+      "f1": 0.4811,
+      "support": 839
+    },
+    {
+      "label": "relief",
+      "precision": 0.1935,
+      "recall": 0.0795,
+      "f1": 0.1127,
+      "support": 151
+    },
+    {
+      "label": "sadness",
+      "precision": 0.377,
+      "recall": 0.3132,
+      "f1": 0.3422,
+      "support": 514
+    },
+    {
+      "label": "surprise",
+      "precision": 0.3871,
+      "recall": 0.055,
+      "f1": 0.0964,
+      "support": 218
+    },
+    {
+      "label": "worry",
+      "precision": 0.3973,
+      "recall": 0.5286,
+      "f1": 0.4537,
+      "support": 838
+    }
+  ],
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      2,
+      0,
+      3,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      5,
+      0,
+      4,
+      0,
+      7
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      7,
+      3,
+      42,
+      1,
+      4,
+      0,
+      19
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      18,
+      0,
+      4,
+      23,
+      1,
+      4,
+      0,
+      24
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      6,
+      83,
+      0,
+      17,
+      39,
+      2,
+      4,
+      0,
+      26
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      7,
+      258,
+      2,
+      77,
+      88,
+      11,
+      14,
+      5,
+      50
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      44,
+      1,
+      21,
+      1,
+      17,
+      2,
+      43
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      92,
+      2,
+      165,
+      52,
+      3,
+      21,
+      7,
+      30
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      116,
+      9,
+      30,
+      452,
+      15,
+      50,
+      1,
+      165
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      53,
+      0,
+      10,
+      42,
+      12,
+      10,
+      0,
+      24
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      31,
+      23,
+      7,
+      66,
+      6,
+      161,
+      0,
+      219
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      40,
+      3,
+      20,
+      60,
+      3,
+      18,
+      12,
+      62
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      67,
+      21,
+      29,
+      148,
+      7,
+      117,
+      4,
+      443
+    ]
+  ],
+  "training_history": {
+    "epoch": [
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0,
+      2.25,
+      2.5,
+      2.75,
+      3.0
+    ],
+    "accuracy": [
+      0.2997,
+      0.3709,
+      0.3622,
+      0.3736,
+      0.412,
+      0.427,
+      0.4224,
+      0.4247,
+      0.4735,
+      0.4698,
+      0.4766,
+      0.4613
+    ],
+    "val_accuracy": [
+      0.3572,
+      0.3643,
+      0.3765,
+      0.3786,
+      0.3783,
+      0.3788,
+      0.3854,
+      0.3854,
+      0.3847,
+      0.3854,
+      0.3821,
+      0.3826
+    ],
+    "loss": [
+      2.0339,
+      1.8549,
+      1.8668,
+      1.8182,
+      1.7346,
+      1.7039,
+      1.7105,
+      1.6829,
+      1.5685,
+      1.5795,
+      1.5676,
+      1.5852
+    ],
+    "val_loss": [
+      1.8783,
+      1.8458,
+      1.8074,
+      1.805,
+      1.8048,
+      1.8153,
+      1.7973,
+      1.801,
+      1.8147,
+      1.8266,
+      1.8273,
+      1.8245
+    ]
+  },
+  "notes": {
+    "best_epoch": 1.75,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "max_len": 128,
+    "batch_size": "16 / 32",
+    "fp16": false,
+    "hardware": "CPU",
+    "epochs": 3.0,
+    "train_minutes": 181.2,
+    "dataset_source": "https://huggingface.co/datasets/tasksource/crowdflower (config text_emotion)",
+    "deviations": "CPU and fp32 instead of Tesla T4 and fp16; far fewer epochs; exact duplicates (same cleaned text and label) removed before splitting.",
+    "history_note": "History evaluated every quarter epoch on the validation split. A duplicate final entry covering only the last 3 training batches (same checkpoint, identical validation metrics) was removed."
+  },
+  "architecture": {
+    "framework": "PyTorch + Hugging Face Transformers",
+    "base_model": "distilbert-base-uncased"
+  }
+}

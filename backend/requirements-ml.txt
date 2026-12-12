@@ -1,0 +1,20 @@
+# Machine-learning runtimes for REAL inference (not needed for MOCK_MODE or the core tests).
+# Install after requirements.txt:  pip install -r requirements-ml.txt
+#
+# PyTorch + Transformers serve:
+#   - the substitute facial model  (backend/models/face_vit/, see training/download_face_model.py)
+#   - the text DistilBERT model    (backend/models/text_distilbert/, see training/train_text_model.py)
+# Tested with torch 2.14 (CPU) and transformers 5.17 on Python 3.10 / Windows.
+torch
+torchvision  # exact official image preprocessing for the face models
+transformers
+
+# Only needed for re-training the text model (training/train_text_model.py):
+scikit-learn
+pandas
+pyarrow
+
+# OPTIONAL - only for the project's own Keras CNN (backend/models/face_cnn.keras), which takes
+# priority over the substitute model when present. Pin it to the SAME version used in the facial
+# training notebook (spec section 3), e.g.:
+#   tensorflow==2.19.0

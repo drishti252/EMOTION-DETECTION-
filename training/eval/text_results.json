@@ -1,0 +1,83 @@
+{
+  "distilbert-13": {
+    "crowdflower_accuracy": 0.3762,
+    "crowdflower_macro_f1": 0.1952,
+    "dair_coarse_accuracy": 0.335,
+    "sec_per_text_cpu": 0.032
+  },
+  "goemotions": {
+    "crowdflower_accuracy": 0.2863,
+    "crowdflower_macro_f1": 0.1435,
+    "dair_coarse_accuracy": 0.4775,
+    "sec_per_text_cpu": 0.103
+  },
+  "zs-deberta-base": {
+    "crowdflower_accuracy": 0.2875,
+    "crowdflower_macro_f1": 0.1644,
+    "dair_coarse_accuracy": 0.6725,
+    "sec_per_text_cpu": 11.796
+  },
+  "zs-deberta-large": {
+    "crowdflower_accuracy": 0.29,
+    "crowdflower_macro_f1": 0.1686,
+    "dair_coarse_accuracy": 0.6312,
+    "sec_per_text_cpu": 60.91
+  },
+  "ensembles": {
+    "distilbert-13+goemotions": {
+      "crowdflower_accuracy": 0.3475,
+      "crowdflower_macro_f1": 0.1841,
+      "dair_coarse_accuracy": 0.4988
+    },
+    "distilbert-13+zs-deberta-base": {
+      "crowdflower_accuracy": 0.3337,
+      "crowdflower_macro_f1": 0.1886,
+      "dair_coarse_accuracy": 0.6438
+    },
+    "distilbert-13+zs-deberta-large": {
+      "crowdflower_accuracy": 0.345,
+      "crowdflower_macro_f1": 0.194,
+      "dair_coarse_accuracy": 0.5887
+    },
+    "goemotions+zs-deberta-base": {
+      "crowdflower_accuracy": 0.3088,
+      "crowdflower_macro_f1": 0.1531,
+      "dair_coarse_accuracy": 0.6388
+    },
+    "goemotions+zs-deberta-large": {
+      "crowdflower_accuracy": 0.3187,
+      "crowdflower_macro_f1": 0.16,
+      "dair_coarse_accuracy": 0.605
+    },
+    "zs-deberta-base+zs-deberta-large": {
+      "crowdflower_accuracy": 0.295,
+      "crowdflower_macro_f1": 0.168,
+      "dair_coarse_accuracy": 0.6713
+    },
+    "distilbert-13+goemotions+zs-deberta-base": {
+      "crowdflower_accuracy": 0.3362,
+      "crowdflower_macro_f1": 0.1675,
+      "dair_coarse_accuracy": 0.6162
+    },
+    "distilbert-13+goemotions+zs-deberta-large": {
+      "crowdflower_accuracy": 0.3412,
+      "crowdflower_macro_f1": 0.1867,
+      "dair_coarse_accuracy": 0.595
+    },
+    "distilbert-13+zs-deberta-base+zs-deberta-large": {
+      "crowdflower_accuracy": 0.3262,
+      "crowdflower_macro_f1": 0.1842,
+      "dair_coarse_accuracy": 0.6512
+    },
+    "goemotions+zs-deberta-base+zs-deberta-large": {
+      "crowdflower_accuracy": 0.3162,
+      "crowdflower_macro_f1": 0.16,
+      "dair_coarse_accuracy": 0.65
+    },
+    "distilbert-13+goemotions+zs-deberta-base+zs-deberta-large": {
+      "crowdflower_accuracy": 0.3287,
+      "crowdflower_macro_f1": 0.1697,
+      "dair_coarse_accuracy": 0.6475
+    }
+  }
+}

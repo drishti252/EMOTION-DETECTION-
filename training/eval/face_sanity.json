@@ -1,0 +1,21 @@
+{
+  "n": 9,
+  "faces_found": 8,
+  "hits": {
+    "trpakov-vit": 6,
+    "dima806-vit": 6,
+    "tanneru-beit-large": 7,
+    "drgm-convnextv2-large": 6,
+    "trpakov-vit+dima806-vit": 6,
+    "trpakov-vit+tanneru-beit-large": 6,
+    "trpakov-vit+drgm-convnextv2-large": 5,
+    "dima806-vit+tanneru-beit-large": 7,
+    "dima806-vit+drgm-convnextv2-large": 7,
+    "tanneru-beit-large+drgm-convnextv2-large": 7,
+    "trpakov-vit+dima806-vit+tanneru-beit-large": 7,
+    "trpakov-vit+dima806-vit+drgm-convnextv2-large": 6,
+    "trpakov-vit+tanneru-beit-large+drgm-convnextv2-large": 6,
+    "dima806-vit+tanneru-beit-large+drgm-convnextv2-large": 7,
+    "trpakov-vit+dima806-vit+tanneru-beit-large+drgm-convnextv2-large": 7
+  }
+}

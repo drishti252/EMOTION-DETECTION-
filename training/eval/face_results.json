@@ -1,0 +1,577 @@
+{
+  "n": 1500,
+  "trpakov-vit": {
+    "repo": "trpakov/vit-face-expression",
+    "sec_per_image_cpu": 0.2,
+    "accuracy": 0.7087,
+    "macro_f1": 0.6967,
+    "weighted_f1": 0.7102,
+    "per_class_f1": {
+      "angry": 0.6185,
+      "disgust": 0.7179,
+      "fear": 0.5654,
+      "happy": 0.9171,
+      "neutral": 0.6565,
+      "sad": 0.5778,
+      "surprise": 0.8235
+    },
+    "per_class": [
+      {
+        "label": "angry",
+        "precision": 0.6116,
+        "recall": 0.6256,
+        "f1": 0.6185,
+        "support": 219
+      },
+      {
+        "label": "disgust",
+        "precision": 0.6667,
+        "recall": 0.7778,
+        "f1": 0.7179,
+        "support": 18
+      },
+      {
+        "label": "fear",
+        "precision": 0.5961,
+        "recall": 0.5378,
+        "f1": 0.5654,
+        "support": 225
+      },
+      {
+        "label": "happy",
+        "precision": 0.927,
+        "recall": 0.9074,
+        "f1": 0.9171,
+        "support": 378
+      },
+      {
+        "label": "neutral",
+        "precision": 0.6667,
+        "recall": 0.6466,
+        "f1": 0.6565,
+        "support": 266
+      },
+      {
+        "label": "sad",
+        "precision": 0.5356,
+        "recall": 0.6272,
+        "f1": 0.5778,
+        "support": 228
+      },
+      {
+        "label": "surprise",
+        "precision": 0.8471,
+        "recall": 0.8012,
+        "f1": 0.8235,
+        "support": 166
+      }
+    ],
+    "confusion_matrix": [
+      [
+        137,
+        3,
+        20,
+        6,
+        21,
+        31,
+        1
+      ],
+      [
+        2,
+        14,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        28,
+        1,
+        121,
+        3,
+        22,
+        40,
+        10
+      ],
+      [
+        7,
+        1,
+        4,
+        343,
+        9,
+        7,
+        7
+      ],
+      [
+        19,
+        0,
+        19,
+        6,
+        172,
+        45,
+        5
+      ],
+      [
+        21,
+        2,
+        25,
+        4,
+        32,
+        143,
+        1
+      ],
+      [
+        10,
+        0,
+        13,
+        8,
+        2,
+        0,
+        133
+      ]
+    ]
+  },
+  "dima806-vit": {
+    "repo": "dima806/facial_emotions_image_detection",
+    "sec_per_image_cpu": 0.249,
+    "accuracy": 0.8807,
+    "macro_f1": 0.8786,
+    "weighted_f1": 0.8807,
+    "per_class_f1": {
+      "angry": 0.8635,
+      "disgust": 0.9,
+      "fear": 0.8257,
+      "happy": 0.9543,
+      "neutral": 0.8561,
+      "sad": 0.8215,
+      "surprise": 0.9294
+    },
+    "per_class": [
+      {
+        "label": "angry",
+        "precision": 0.8465,
+        "recall": 0.8813,
+        "f1": 0.8635,
+        "support": 219
+      },
+      {
+        "label": "disgust",
+        "precision": 0.8182,
+        "recall": 1.0,
+        "f1": 0.9,
+        "support": 18
+      },
+      {
+        "label": "fear",
+        "precision": 0.8531,
+        "recall": 0.8,
+        "f1": 0.8257,
+        "support": 225
+      },
+      {
+        "label": "happy",
+        "precision": 0.9699,
+        "recall": 0.9392,
+        "f1": 0.9543,
+        "support": 378
+      },
+      {
+        "label": "neutral",
+        "precision": 0.8626,
+        "recall": 0.8496,
+        "f1": 0.8561,
+        "support": 266
+      },
+      {
+        "label": "sad",
+        "precision": 0.8059,
+        "recall": 0.8377,
+        "f1": 0.8215,
+        "support": 228
+      },
+      {
+        "label": "surprise",
+        "precision": 0.908,
+        "recall": 0.9518,
+        "f1": 0.9294,
+        "support": 166
+      }
+    ],
+    "confusion_matrix": [
+      [
+        193,
+        3,
+        7,
+        0,
+        7,
+        9,
+        0
+      ],
+      [
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        14,
+        1,
+        180,
+        1,
+        10,
+        13,
+        6
+      ],
+      [
+        2,
+        0,
+        0,
+        355,
+        8,
+        6,
+        7
+      ],
+      [
+        7,
+        0,
+        9,
+        4,
+        226,
+        18,
+        2
+      ],
+      [
+        10,
+        0,
+        11,
+        4,
+        11,
+        191,
+        1
+      ],
+      [
+        2,
+        0,
+        4,
+        2,
+        0,
+        0,
+        158
+      ]
+    ]
+  },
+  "tanneru-beit-large": {
+    "repo": "Tanneru/Facial-Emotion-Detection-FER-RAFDB-AffectNet-BEIT-Large",
+    "sec_per_image_cpu": 1.395,
+    "accuracy": 0.6353,
+    "macro_f1": 0.5673,
+    "weighted_f1": 0.5947,
+    "per_class_f1": {
+      "angry": 0.0,
+      "disgust": 0.5714,
+      "fear": 0.528,
+      "happy": 0.8867,
+      "neutral": 0.6591,
+      "sad": 0.5224,
+      "surprise": 0.8034
+    },
+    "per_class": [
+      {
+        "label": "angry",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 219
+      },
+      {
+        "label": "disgust",
+        "precision": 0.4516,
+        "recall": 0.7778,
+        "f1": 0.5714,
+        "support": 18
+      },
+      {
+        "label": "fear",
+        "precision": 0.48,
+        "recall": 0.5867,
+        "f1": 0.528,
+        "support": 225
+      },
+      {
+        "label": "happy",
+        "precision": 0.9277,
+        "recall": 0.8492,
+        "f1": 0.8867,
+        "support": 378
+      },
+      {
+        "label": "neutral",
+        "precision": 0.58,
+        "recall": 0.7632,
+        "f1": 0.6591,
+        "support": 266
+      },
+      {
+        "label": "sad",
+        "precision": 0.4545,
+        "recall": 0.614,
+        "f1": 0.5224,
+        "support": 228
+      },
+      {
+        "label": "surprise",
+        "precision": 0.7526,
+        "recall": 0.8614,
+        "f1": 0.8034,
+        "support": 166
+      }
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        11,
+        89,
+        12,
+        34,
+        66,
+        7
+      ],
+      [
+        0,
+        14,
+        3,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        132,
+        2,
+        29,
+        46,
+        15
+      ],
+      [
+        0,
+        0,
+        11,
+        321,
+        22,
+        9,
+        15
+      ],
+      [
+        0,
+        3,
+        10,
+        2,
+        203,
+        43,
+        5
+      ],
+      [
+        0,
+        1,
+        18,
+        5,
+        59,
+        140,
+        5
+      ],
+      [
+        0,
+        1,
+        12,
+        4,
+        3,
+        3,
+        143
+      ]
+    ]
+  },
+  "drgm-convnextv2-large": {
+    "repo": "DrGM/DrGM-ConvNeXt-V2L-Facial-Emotion-Recognition",
+    "sec_per_image_cpu": 0.601,
+    "accuracy": 0.96,
+    "macro_f1": 0.9562,
+    "weighted_f1": 0.9599,
+    "per_class_f1": {
+      "angry": 0.9455,
+      "disgust": 0.9474,
+      "fear": 0.9336,
+      "happy": 0.9894,
+      "neutral": 0.9683,
+      "sad": 0.9237,
+      "surprise": 0.9852
+    },
+    "per_class": [
+      {
+        "label": "angry",
+        "precision": 0.9412,
+        "recall": 0.9498,
+        "f1": 0.9455,
+        "support": 219
+      },
+      {
+        "label": "disgust",
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1": 0.9474,
+        "support": 18
+      },
+      {
+        "label": "fear",
+        "precision": 0.9623,
+        "recall": 0.9067,
+        "f1": 0.9336,
+        "support": 225
+      },
+      {
+        "label": "happy",
+        "precision": 0.9947,
+        "recall": 0.9841,
+        "f1": 0.9894,
+        "support": 378
+      },
+      {
+        "label": "neutral",
+        "precision": 0.9594,
+        "recall": 0.9774,
+        "f1": 0.9683,
+        "support": 266
+      },
+      {
+        "label": "sad",
+        "precision": 0.9177,
+        "recall": 0.9298,
+        "f1": 0.9237,
+        "support": 228
+      },
+      {
+        "label": "surprise",
+        "precision": 0.9708,
+        "recall": 1.0,
+        "f1": 0.9852,
+        "support": 166
+      }
+    ],
+    "confusion_matrix": [
+      [
+        208,
+        1,
+        4,
+        0,
+        0,
+        5,
+        1
+      ],
+      [
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        1,
+        204,
+        1,
+        2,
+        9,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        372,
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        260,
+        4,
+        0
+      ],
+      [
+        4,
+        0,
+        4,
+        1,
+        7,
+        212,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        166
+      ]
+    ]
+  },
+  "ensembles": {
+    "dima806-vit+drgm-convnextv2-large": {
+      "accuracy": 0.9653,
+      "macro_f1": 0.9609
+    },
+    "dima806-vit+tanneru-beit-large+drgm-convnextv2-large": {
+      "accuracy": 0.9327,
+      "macro_f1": 0.9289
+    },
+    "tanneru-beit-large+drgm-convnextv2-large": {
+      "accuracy": 0.924,
+      "macro_f1": 0.904
+    },
+    "trpakov-vit+dima806-vit+drgm-convnextv2-large": {
+      "accuracy": 0.9073,
+      "macro_f1": 0.909
+    },
+    "trpakov-vit+dima806-vit+tanneru-beit-large+drgm-convnextv2-large": {
+      "accuracy": 0.8827,
+      "macro_f1": 0.8835
+    },
+    "trpakov-vit+drgm-convnextv2-large": {
+      "accuracy": 0.864,
+      "macro_f1": 0.8605
+    },
+    "trpakov-vit+tanneru-beit-large+drgm-convnextv2-large": {
+      "accuracy": 0.8447,
+      "macro_f1": 0.835
+    },
+    "dima806-vit+tanneru-beit-large": {
+      "accuracy": 0.8387,
+      "macro_f1": 0.8307
+    },
+    "trpakov-vit+dima806-vit": {
+      "accuracy": 0.8053,
+      "macro_f1": 0.8044
+    },
+    "trpakov-vit+dima806-vit+tanneru-beit-large": {
+      "accuracy": 0.8047,
+      "macro_f1": 0.8013
+    },
+    "trpakov-vit+tanneru-beit-large": {
+      "accuracy": 0.7347,
+      "macro_f1": 0.7212
+    }
+  }
+}
